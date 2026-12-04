@@ -11,9 +11,11 @@ import org.springframework.web.bind.annotation.GetMapping;
 public class GradeController {
 
     List<Grade> studentGrades = Arrays.asList(
-        new Grade("Harry", "Potions", "C-"),
-        new Grade("Hermione", "Arithmancy", "A+"),
-        new Grade("Neville", "Charms", "A-")
+        new Grade("Jack Huebner", "Software Engineering", "B+"),
+        new Grade("Caden Villareal", "Software Engineering", "A"),
+        new Grade("Tim Guthrie", "Video/Photography", "A+"),
+        new Grade("Catheine Baker", "Algorithms", "A+"),
+        new Grade("Steven Fernandes", "Machine Learning", "A++++")
     );
 
     @GetMapping("/grades")
